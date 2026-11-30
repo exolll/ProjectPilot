@@ -115,12 +115,19 @@ Word（DOCX）PDF 输入：
 
 **四个状态：**
 
-| 状态 | 触发时机 | 姿态 |
-|---|---|---|
-| 休息 | 空闲或尚未开始任务 | <img src="docs/assets/pet-rest.png" width="120" alt="休息"> |
-| 工作 | 检索与分析流程运行中 | <img src="docs/assets/pet-typing.png" width="120" alt="工作"> |
-| 疑问 | 等待用户确认，或需要补充信息 | <img src="docs/assets/pet-question.png" width="120" alt="疑问"> |
-| 欢呼 | 推荐结果生成、流程完成 | <img src="docs/assets/pet-cheer.png" width="120" alt="欢呼"> |
+<div align="center">
+<table width="100%">
+<thead>
+<tr><th align="center">状态</th><th align="center">触发时机</th><th align="center">姿态</th></tr>
+</thead>
+<tbody>
+<tr><td align="center">休息</td><td align="center">空闲或尚未开始任务</td><td align="center"><img src="docs/assets/pet-rest.png" width="150" alt="休息"></td></tr>
+<tr><td align="center">工作</td><td align="center">检索与分析流程运行中</td><td align="center"><img src="docs/assets/pet-typing.png" width="150" alt="工作"></td></tr>
+<tr><td align="center">疑问</td><td align="center">等待用户确认，或需要补充信息</td><td align="center"><img src="docs/assets/pet-question.png" width="150" alt="疑问"></td></tr>
+<tr><td align="center">欢呼</td><td align="center">推荐结果生成、流程完成</td><td align="center"><img src="docs/assets/pet-cheer.png" width="150" alt="欢呼"></td></tr>
+</tbody>
+</table>
+</div>
 
 ## 核心功能
 
