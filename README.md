@@ -2,7 +2,7 @@
 
 > 将项目想法转化为结构化需求，通过智能查询规划和多路检索发现相关 GitHub 仓库，并辅助用户比较候选项目。
 
-[![GitHub](https://img.shields.io/badge/GitHub-nlp--project-181717?logo=github)](https://github.com/exolll/ProjectPilot)
+[![GitHub](https://img.shields.io/badge/GitHub-ProjectPilot-181717?logo=github)](https://github.com/exolll/ProjectPilot)
 [![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
@@ -160,7 +160,7 @@ README 引用是辅助分析材料。检索相关性本身不等于候选项目�
 ## 仓库结构
 
 ```text
-nlp-project/
+ProjectPilot/
 ├── .env.example
 ├── README.md
 ├── README_CN.md
