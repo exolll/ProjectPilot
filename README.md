@@ -8,7 +8,7 @@
 [![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 
 **在线体验：** [ProjectPilot](https://projectpilot-khh5iex7ivp.qoder.website/)  
-**GitHub：** [exolll/nlp-project](https://github.com/exolll/nlp-project)
+**GitHub：** [exolll/ProjectPilot](https://github.com/exolll/ProjectPilot)
 
 ---
 
