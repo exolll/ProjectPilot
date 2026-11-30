@@ -92,10 +92,17 @@ Word（DOCX）PDF 输入：
 
 提供两个填写入口：
 
-| 入口 | 位置 | 说明 |
-|---|---|---|
-| 顶栏快捷输入 | 主界面右上角「粘贴 DeepSeek API Key (sk-…)」输入框 | 无需打开设置，输入后点击「保存」即可 |
-| 设置抽屉 | 右上角「设置」→「模型 API Key」 | 查看完整说明，保存或清除 Key |
+<div align="center">
+<table width="100%">
+<thead>
+<tr><th align="center">入口</th><th align="center">位置</th><th align="center">说明</th></tr>
+</thead>
+<tbody>
+<tr><td align="center">顶栏快捷输入</td><td align="center">主界面右上角「粘贴 DeepSeek API Key (sk-…)」输入框</td><td align="center">无需打开设置，输入后点击「保存」即可</td></tr>
+<tr><td align="center">设置抽屉</td><td align="center">右上角「设置」→「模型 API Key」</td><td align="center">查看完整说明，保存或清除 Key</td></tr>
+</tbody>
+</table>
+</div>
 
 保存后顶栏状态从「API 未连接」变为「API 已连接」，即可提交材料并开始全部流程。
 
@@ -133,19 +140,26 @@ Word（DOCX）PDF 输入：
 
 ## 核心功能
 
-| 功能模块 | 说明 |
-|---|---|
-| 项目输入 | 上传 PDF / DOCX，或直接输入项目需求 |
-| 需求提取 | 使用大模型提取项目目标、功能和技术约束 |
-| 需求确认 | 用户检查、编辑并确认结构化需求 |
-| 查询规划 | 根据确认后的需求生成搜索查询 |
-| GitHub 检索 | 通过 GitHub API 搜索候选仓库 |
-| 候选筛选 | 对候选仓库去重和初步筛选 |
-| README 采集 | 获取并处理候选仓库 README |
-| 混合检索 | 结合 BM25、关键词评分和稠密向量检索 |
-| 排名融合 | 使用 RRF 融合不同检索方式的结果 |
-| 项目分析 | 展示候选项目资料及需求匹配分析 |
-| 来源信息 | 保留部分 README 来源，作为分析参考 |
+<div align="center">
+<table width="100%">
+<thead>
+<tr><th align="center">功能模块</th><th align="center">说明</th></tr>
+</thead>
+<tbody>
+<tr><td align="center">项目输入</td><td align="center">上传 PDF / DOCX，或直接输入项目需求</td></tr>
+<tr><td align="center">需求提取</td><td align="center">使用大模型提取项目目标、功能和技术约束</td></tr>
+<tr><td align="center">需求确认</td><td align="center">用户检查、编辑并确认结构化需求</td></tr>
+<tr><td align="center">查询规划</td><td align="center">根据确认后的需求生成搜索查询</td></tr>
+<tr><td align="center">GitHub 检索</td><td align="center">通过 GitHub API 搜索候选仓库</td></tr>
+<tr><td align="center">候选筛选</td><td align="center">对候选仓库去重和初步筛选</td></tr>
+<tr><td align="center">README 采集</td><td align="center">获取并处理候选仓库 README</td></tr>
+<tr><td align="center">混合检索</td><td align="center">结合 BM25、关键词评分和稠密向量检索</td></tr>
+<tr><td align="center">排名融合</td><td align="center">使用 RRF 融合不同检索方式的结果</td></tr>
+<tr><td align="center">项目分析</td><td align="center">展示候选项目资料及需求匹配分析</td></tr>
+<tr><td align="center">来源信息</td><td align="center">保留部分 README 来源，作为分析参考</td></tr>
+</tbody>
+</table>
+</div>
 
 ## 系统工作流程
 
@@ -194,18 +208,25 @@ README 引用是辅助分析材料。检索相关性本身不等于候选项目�
 
 ## 技术栈
 
-| 层次 | 技术 |
-|---|---|
-| 前端 | React 19、TypeScript、Vite 6 |
-| 后端 | Python 3.12+、FastAPI、Uvicorn |
-| 数据校验 | Pydantic 2、pydantic-settings |
-| 文档解析 | PyMuPDF、python-docx |
-| 大模型 | DeepSeek API |
-| 仓库发现 | GitHub REST API |
-| Embedding | SiliconFlow API、`BAAI/bge-m3` |
-| 向量检索 | ChromaDB |
-| 搜索数据持久化 | SQLAlchemy、Alembic、MySQL / PyMySQL |
-| 对象存储 | 本地开发存储；生产环境使用 S3 兼容存储 |
+<div align="center">
+<table width="100%">
+<thead>
+<tr><th align="center">层次</th><th align="center">技术</th></tr>
+</thead>
+<tbody>
+<tr><td align="center">前端</td><td align="center">React 19、TypeScript、Vite 6</td></tr>
+<tr><td align="center">后端</td><td align="center">Python 3.12+、FastAPI、Uvicorn</td></tr>
+<tr><td align="center">数据校验</td><td align="center">Pydantic 2、pydantic-settings</td></tr>
+<tr><td align="center">文档解析</td><td align="center">PyMuPDF、python-docx</td></tr>
+<tr><td align="center">大模型</td><td align="center">DeepSeek API</td></tr>
+<tr><td align="center">仓库发现</td><td align="center">GitHub REST API</td></tr>
+<tr><td align="center">Embedding</td><td align="center">SiliconFlow API、<code>BAAI/bge-m3</code></td></tr>
+<tr><td align="center">向量检索</td><td align="center">ChromaDB</td></tr>
+<tr><td align="center">搜索数据持久化</td><td align="center">SQLAlchemy、Alembic、MySQL / PyMySQL</td></tr>
+<tr><td align="center">对象存储</td><td align="center">本地开发存储；生产环境使用 S3 兼容存储</td></tr>
+</tbody>
+</table>
+</div>
 
 ## 仓库结构
 
