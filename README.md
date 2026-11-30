@@ -98,11 +98,11 @@ Word（DOCX）PDF 输入：
 - Key 只保存在当前标签页的会话存储中：刷新无需重填，关闭标签页后自动清除；不会写入 localStorage，也不会保存到服务器。
 - 保存 Key 即表示同意将其用于后续全部分析流程；这些步骤调用模型可能产生费用，费用以服务方实际计量为准。
 
-![设置中的模型 API Key 与桌面宠物开关](docs/assets/guide-api-key-settings.png)
+<img src="docs/assets/guide-api-key-settings.png" width="440" alt="设置中的模型 API Key 与桌面宠物开关">
 
 顶栏快捷输入入口（右上角）：
 
-![顶栏 API Key 快捷输入](docs/assets/guide-api-key-header.png)
+<img src="docs/assets/guide-api-key-header.png" width="720" alt="顶栏 API Key 快捷输入">
 
 ### 桌面宠物
 
@@ -117,10 +117,10 @@ Word（DOCX）PDF 输入：
 
 | 状态 | 触发时机 | 姿态 |
 |---|---|---|
-| 休息 | 空闲或尚未开始任务 | ![休息](docs/assets/pet-rest.png) |
-| 工作 | 检索与分析流程运行中 | ![工作](docs/assets/pet-typing.png) |
-| 疑问 | 等待用户确认，或需要补充信息 | ![疑问](docs/assets/pet-question.png) |
-| 欢呼 | 推荐结果生成、流程完成 | ![欢呼](docs/assets/pet-cheer.png) |
+| 休息 | 空闲或尚未开始任务 | <img src="docs/assets/pet-rest.png" width="120" alt="休息"> |
+| 工作 | 检索与分析流程运行中 | <img src="docs/assets/pet-typing.png" width="120" alt="工作"> |
+| 疑问 | 等待用户确认，或需要补充信息 | <img src="docs/assets/pet-question.png" width="120" alt="疑问"> |
+| 欢呼 | 推荐结果生成、流程完成 | <img src="docs/assets/pet-cheer.png" width="120" alt="欢呼"> |
 
 ## 核心功能
 
