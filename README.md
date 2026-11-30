@@ -49,6 +49,54 @@ ProjectPilot 希望通过 AI Agent 将需求理解、查询规划、仓库检索
 | 项目分析 | 展示候选项目资料及需求匹配分析 |
 | 来源信息 | 保留部分 README 来源，作为分析参考 |
 
+
+## 产品演示
+
+### 在线体验
+
+- 主入口（服务器直连，功能完整）：<http://47.94.21.19/>
+- 备用（Qoder Sites）：<https://projectpilot-khh5iex7ivp.qoder.website/>
+
+### 演示视频
+
+[![ProjectPilot 演示视频（点击播放）]
+
+时长 1 分 23 秒，覆盖材料输入、需求提取与确认、检索与最终推荐结果。视频文件与本文档同目录：`demo录制.mp4`。
+
+### 产品流程截图
+
+#### 1. 上传 PDF 材料并查看标准化预览
+
+![项目需求输入](docs/assets/demo-01-input.png)
+
+#### 2. 提取并确认需求
+
+![需求提取与确认](docs/assets/demo-02-requirements.png)
+
+修改单条需求后保存为新版本，需求完整度实时更新；有未保存修改时，确认按钮会被禁用：
+
+![需求编辑与版本保存](docs/assets/demo-03-edit.png)
+
+#### 3. 最终推荐结果
+
+![项目推荐结果](docs/assets/demo-04-results.png)
+
+#### 4. 候选项目的证据核查与评分明细
+
+![候选项目评分明细](docs/assets/demo-05-detail.png)
+
+#### 5. 三种输入形态
+
+Word（DOCX）输入：
+
+![DOCX 输入](docs/assets/demo-06-docx.png)
+
+纯文本输入：
+
+![纯文本输入](docs/assets/demo-07-text.png)
+
+> 查询规划、GitHub 候选列表与检索片段界面的截图暂未随文档提供，可在在线体验中查看。所有截图均不包含 API Key、访问令牌、私人文档或个人信息。
+
 ## 系统工作流程
 
 ```mermaid
@@ -159,135 +207,7 @@ nlp-project/
         └── styles.css
 ```
 
-## 本地运行
 
-### 环境要求
-
-- Python 3.12 或更高版本
-- Node.js 和 npm
-- Git
-
-完整搜索和分析流程还依赖外部服务及凭证，包括 GitHub API、用户提供的 DeepSeek API Key、SiliconFlow Embedding、MySQL 和 ChromaDB。
-
-### 1. 克隆仓库
-
-```powershell
-git clone --branch master --single-branch https://github.com/exolll/nlp-project.git
-cd nlp-project
-```
-
-### 2. 配置后端
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -e "./backend"
-if (-not (Test-Path .env)) { Copy-Item .env.example .env }
-```
-
-根据需要编辑 `.env`。不要将密钥提交到 Git。
-
-### 3. 启动后端
-
-在仓库根目录执行：
-
-```powershell
-.\.venv\Scripts\python.exe -m uvicorn app.main:app --app-dir backend --host 127.0.0.1 --port 8000
-```
-
-后端 API 地址：`http://127.0.0.1:8000`  
-FastAPI 接口文档：`http://127.0.0.1:8000/docs`
-
-### 4. 安装并启动前端
-
-另开一个终端：
-
-```powershell
-cd frontend
-npm ci
-npm run dev
-```
-
-打开 Vite 输出的本地地址（当前配置使用 `http://127.0.0.1:5173/`）。
-
-### 5. 构建前端
-
-在 `frontend/` 目录执行：
-
-```powershell
-npm ci
-npm run build
-```
-
-## 环境配置
-
-仓库提供 `.env.example`。重要配置包括：
-
-| 变量 | 用途 |
-|---|---|
-| `ENVIRONMENT` | 运行环境 |
-| `STORAGE_BACKEND` | 本地或 S3 对象存储 |
-| `LOCAL_STORAGE_DIRECTORY` | 本地对象存储目录 |
-| `CORS_ORIGINS` | 允许访问的前端来源 |
-| `DEEPSEEK_BASE_URL` / `DEEPSEEK_MODEL` | DeepSeek API 地址与模型 |
-| `SILICONFLOW_API_KEY` | Embedding 服务凭证 |
-| `EMBEDDING_MODEL` | Embedding 模型，当前配置为 `BAAI/bge-m3` |
-| `EMBEDDING_ENABLED` | 开发时启用或关闭 Embedding |
-| `CHROMA_PATH` | Chroma 本地持久化目录 |
-| `MYSQL_HOST`、`MYSQL_PORT`、`MYSQL_DATABASE`、`MYSQL_USER`、`MYSQL_PASSWORD` | 搜索数据库连接 |
-| `S3_*` | S3 兼容对象存储配置 |
-
-**API Key 安全：** 应由用户在页面中提供 DeepSeek Key，并随模型请求传递。`.env.example` 中服务端 `DEEPSEEK_API_KEY` 明确要求留空。不要将密钥写入前端源码或提交到 Git。
-
-如果只调试输入流程且暂时不使用 Embedding 服务，可参考 `.env.example` 设置 `EMBEDDING_ENABLED=false`。完整搜索和检索需要配置相应服务。
-
-生产环境需要私有 S3 兼容存储，以及额外的数据库、网络和安全配置。不要将开发环境直接暴露到公网。
-
-## 产品演示
-
-### 在线体验
-
-- 主入口（服务器直连，功能完整）：<http://47.94.21.19/>
-- 备用（Qoder Sites）：<https://projectpilot-khh5iex7ivp.qoder.website/>
-
-### 演示视频
-
-[![ProjectPilot 演示视频（点击播放）]
-
-时长 1 分 23 秒，覆盖材料输入、需求提取与确认、检索与最终推荐结果。视频文件与本文档同目录：`demo录制.mp4`。
-
-### 产品流程截图
-
-#### 1. 上传 PDF 材料并查看标准化预览
-
-![项目需求输入](docs/assets/demo-01-input.png)
-
-#### 2. 提取并确认需求
-
-![需求提取与确认](docs/assets/demo-02-requirements.png)
-
-修改单条需求后保存为新版本，需求完整度实时更新；有未保存修改时，确认按钮会被禁用：
-
-![需求编辑与版本保存](docs/assets/demo-03-edit.png)
-
-#### 3. 最终推荐结果
-
-![项目推荐结果](docs/assets/demo-04-results.png)
-
-#### 4. 候选项目的证据核查与评分明细
-
-![候选项目评分明细](docs/assets/demo-05-detail.png)
-
-#### 5. 三种输入形态
-
-Word（DOCX）输入：
-
-![DOCX 输入](docs/assets/demo-06-docx.png)
-
-纯文本输入：
-
-![纯文本输入](docs/assets/demo-07-text.png)
-
-> 查询规划、GitHub 候选列表与检索片段界面的截图暂未随文档提供，可在在线体验中查看。所有截图均不包含 API Key、访问令牌、私人文档或个人信息。
 
 ## 验证方式与局限
 
