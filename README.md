@@ -2,10 +2,12 @@
 
 > 将项目想法转化为结构化需求，通过智能查询规划和多路检索发现相关 GitHub 仓库，并辅助用户比较候选项目。
 
-[![GitHub](https://img.shields.io/badge/GitHub-ProjectPilot-181717?logo=github)](https://github.com/exolll/ProjectPilot)
-[![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+<p align="center">
+  <a href="https://github.com/exolll/ProjectPilot"><img src="https://img.shields.io/badge/GitHub-ProjectPilot-181717?logo=github" alt="GitHub"></a>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white" alt="Python"></a>
+  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" alt="React"></a>
+  <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white" alt="FastAPI"></a>
+</p>
 
 **在线体验：** [ProjectPilot](https://projectpilot-khh5iex7ivp.qoder.website/)  
 **GitHub：** [exolll/ProjectPilot](https://github.com/exolll/ProjectPilot)
@@ -43,7 +45,9 @@ ProjectPilot 希望通过 AI Agent 将需求理解、查询规划、仓库检索
 
 ### 演示视频
 
-[![ProjectPilot 演示视频（点击播放）](docs/assets/demo-video-cover.png)](./demo录制.mp4)
+<p align="center">
+  <a href="./demo录制.mp4"><img src="docs/assets/demo-video-cover.png" alt="ProjectPilot 演示视频（点击播放）"></a>
+</p>
 
 点击封面即可在 GitHub 上播放视频（仓库文件 `demo录制.mp4`）。时长 1 分 23 秒，覆盖材料输入、需求提取与确认、检索与最终推荐结果。
 
@@ -51,33 +55,33 @@ ProjectPilot 希望通过 AI Agent 将需求理解、查询规划、仓库检索
 
 #### 1. 上传 PDF 材料并查看标准化预览
 
-![项目需求输入](docs/assets/demo-01-input.png)
+<p align="center"><img src="docs/assets/demo-01-input.png" alt="项目需求输入"></p>
 
 #### 2. 提取并确认需求
 
-![需求提取与确认](docs/assets/demo-02-requirements.png)
+<p align="center"><img src="docs/assets/demo-02-requirements.png" alt="需求提取与确认"></p>
 
 修改单条需求后保存为新版本，需求完整度实时更新；有未保存修改时，确认按钮会被禁用：
 
-![需求编辑与版本保存](docs/assets/demo-03-edit.png)
+<p align="center"><img src="docs/assets/demo-03-edit.png" alt="需求编辑与版本保存"></p>
 
 #### 3. 最终推荐结果
 
-![项目推荐结果](docs/assets/demo-04-results.png)
+<p align="center"><img src="docs/assets/demo-04-results.png" alt="项目推荐结果"></p>
 
 #### 4. 候选项目的证据核查与评分明细
 
-![候选项目评分明细](docs/assets/demo-05-detail.png)
+<p align="center"><img src="docs/assets/demo-05-detail.png" alt="候选项目评分明细"></p>
 
 #### 5. 三种输入形态
 
 Word（DOCX）PDF 输入：
 
-![DOCX 输入](docs/assets/demo-06-docx.png)
+<p align="center"><img src="docs/assets/demo-06-docx.png" alt="DOCX 输入"></p>
 
 纯文本输入：
 
-![纯文本输入](docs/assets/demo-07-text.png)
+<p align="center"><img src="docs/assets/demo-07-text.png" alt="纯文本输入"></p>
 
 
 ## 使用说明
@@ -98,11 +102,11 @@ Word（DOCX）PDF 输入：
 - Key 只保存在当前标签页的会话存储中：刷新无需重填，关闭标签页后自动清除；不会写入 localStorage，也不会保存到服务器。
 - 保存 Key 即表示同意将其用于后续全部分析流程；这些步骤调用模型可能产生费用，费用以服务方实际计量为准。
 
-<img src="docs/assets/guide-api-key-settings.png" width="440" alt="设置中的模型 API Key 与桌面宠物开关">
+<p align="center"><img src="docs/assets/guide-api-key-settings.png" width="440" alt="设置中的模型 API Key 与桌面宠物开关"></p>
 
 顶栏快捷输入入口（右上角）：
 
-<img src="docs/assets/guide-api-key-header.png" width="720" alt="顶栏 API Key 快捷输入">
+<p align="center"><img src="docs/assets/guide-api-key-header.png" width="720" alt="顶栏 API Key 快捷输入"></p>
 
 ### 桌面宠物
 
