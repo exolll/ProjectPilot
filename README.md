@@ -71,7 +71,7 @@ ProjectPilot 希望通过 AI Agent 将需求理解、查询规划、仓库检索
 
 #### 5. 三种输入形态
 
-Word（DOCX）输入：
+Word（DOCX）PDF 输入：
 
 ![DOCX 输入](docs/assets/demo-06-docx.png)
 
@@ -79,7 +79,6 @@ Word（DOCX）输入：
 
 ![纯文本输入](docs/assets/demo-07-text.png)
 
-> 查询规划、GitHub 候选列表与检索片段界面的截图暂未随文档提供，可在在线体验中查看。所有截图均不包含 API Key、访问令牌、私人文档或个人信息。
 
 ## 核心功能
 
