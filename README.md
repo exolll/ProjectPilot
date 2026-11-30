@@ -43,9 +43,9 @@ ProjectPilot 希望通过 AI Agent 将需求理解、查询规划、仓库检索
 
 ### 演示视频
 
-[![ProjectPilot 演示视频（点击播放）]
+[![ProjectPilot 演示视频（点击播放）](docs/assets/demo-video-cover.png)](./demo录制.mp4)
 
-时长 1 分 23 秒，覆盖材料输入、需求提取与确认、检索与最终推荐结果。视频文件与本文档同目录：`demo录制.mp4`。
+点击封面即可在 GitHub 上播放视频（仓库文件 `demo录制.mp4`）。时长 1 分 23 秒，覆盖材料输入、需求提取与确认、检索与最终推荐结果。
 
 ### 产品流程截图
 
