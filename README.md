@@ -102,8 +102,6 @@ Word（DOCX）PDF 输入：
 - Key 只保存在当前标签页的会话存储中：刷新无需重填，关闭标签页后自动清除；不会写入 localStorage，也不会保存到服务器。
 - 保存 Key 即表示同意将其用于后续全部分析流程；这些步骤调用模型可能产生费用，费用以服务方实际计量为准。
 
-<p align="center"><img src="docs/assets/guide-api-key-settings.png" width="440" alt="设置中的模型 API Key 与桌面宠物开关"></p>
-
 顶栏快捷输入入口（右上角）：
 
 <p align="center"><img src="docs/assets/guide-api-key-header.png" width="720" alt="顶栏 API Key 快捷输入"></p>
